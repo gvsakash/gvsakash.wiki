@@ -1,14 +1,6 @@
-## Technical portfolio
+* This is an overview of my Data Science / ML oriented projects over the years. Reports and repository links are included.
 
-- This Repo consolidates most of the projects I worked(ing) on. 
-- Explored mainly with Python and the relevant Data Science tools, particular to the projects. 
-- Click on the projects to see documentation and code in respective repo's. Final reports attached for the same.
-
-Please feel free to contact me on [Linkedin](https://www.linkedin.com/in/govindarajula) or by email: [govindarajula@u.northwestern.edu](govindarajula@u.northwestern.edu).
-
-##### Resume: [here](https://github.com/govindarajula/ms/blob/master/akash-proj.pdf)
-
-## Projects and Research
+Contact me on [Linkedin](https://www.linkedin.com/in/gvsaksh) or by email: [gvskash@u.northwestern.edu](gvsakash@u.northwestern.edu).
 
 ### Data Science Projects:
 
